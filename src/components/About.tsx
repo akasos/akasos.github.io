@@ -19,7 +19,7 @@ export default function About() {
         <div className="profile-pic-header">
           <i className="material-icons">face</i>
         </div>
-        <img className="me-photo" alt="Austin Stephens" src={asset("img/other/photo_me_3.png")} />
+        <img className="me-photo" alt="Austin Stephens" src={asset("img/other/photo_me_4.png")} />
       </div>
 
       <div className="hobbies-container">

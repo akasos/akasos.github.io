@@ -18,4 +18,4 @@ Pushes to `master` build the site and deploy `dist/` to GitHub Pages via
 
 ## Updating the profile photo
 
-Replace `public/img/other/photo_me_3.png` (or change the `src` of `.me-photo` in `index.html`).
+Replace `public/img/other/photo_me_4.png` (or change the `src` of `.me-photo` in `index.html`).

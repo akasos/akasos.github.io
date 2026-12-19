@@ -54,7 +54,7 @@ export default function Contact() {
           <i className="material-icons contact-icons">phone</i>801-721-5994
         </p>
         <p className="contact-info email">
-          <i className="material-icons contact-icons">email</i>austinstephens424@gmail.com
+          <i className="material-icons contact-icons">email</i>austinmoptop@gmail.com
         </p>
       </div>
 
