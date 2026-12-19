@@ -1,6 +1,6 @@
 # Austin Stephens portfolio
 
-My personal 'get to know me' website, built with [Vite](https://vite.dev) and TypeScript.
+My personal 'get to know me' website, built with [React](https://react.dev), [Vite](https://vite.dev) and TypeScript.
 
 ## Development
 
