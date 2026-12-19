@@ -7,4 +7,5 @@
 .idea/
 notes.txt
 node_modules
-akasos.github.io.iml
+akasos.github.io.imlnode_modules
+dist
