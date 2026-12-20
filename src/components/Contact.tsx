@@ -1,44 +1,16 @@
-import { useEffect, useRef } from "react";
-
-const GOOGLE_MAPS_KEY = "AIzaSyAw6nbw1YUqNuPGnXDLlrz1tZcpzQ4eTE0";
-const CENTER = { lat: 41.228963, lng: -111.975771 };
-
-function loadGoogleMaps(): Promise<void> {
-  if (window.google?.maps) return Promise.resolve();
-  return new Promise((resolve, reject) => {
-    const script = document.createElement("script");
-    script.src = `https://maps.googleapis.com/maps/api/js?key=${GOOGLE_MAPS_KEY}`;
-    script.async = true;
-    script.onload = () => resolve();
-    script.onerror = reject;
-    document.head.appendChild(script);
-  });
-}
 
 function Map() {
-  const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    let cancelled = false;
-    loadGoogleMaps()
-      .then(() => {
-        if (cancelled || !ref.current) return;
-        const map = new google.maps.Map(ref.current, {
-          center: CENTER,
-          zoom: 6,
-          disableDefaultUI: true,
-          zoomControl: false,
-          gestureHandling: "none",
-        });
-        new google.maps.Marker({ position: CENTER, map });
-      })
-      .catch(() => {});
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  return <div id="googleMap" ref={ref}></div>;
+  return (
+    <div id="googleMap">
+      <iframe
+        title="Map of Ogden, UT"
+        src="https://maps.google.com/maps?q=Ogden,+UT&z=8&output=embed"
+        style={{ border: 0, width: "100%", height: "100%" }}
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+      />
+    </div>
+  );
 }
 
 export default function Contact() {
