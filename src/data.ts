@@ -39,6 +39,6 @@ export const hobbies = [
 
 export const skills = [
   { title: "HTML, CSS, Javascript, React", percent: 80 },
-  { title: "Spring", percent: 40 },
-  { title: "Java", percent: 50 },
+  { title: "Spring", percent: 65 },
+  { title: "Java", percent: 65 },
 ];
