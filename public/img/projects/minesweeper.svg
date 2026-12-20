@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#bdbdbd"/>
+  <g stroke="#7b7b7b" stroke-width="2">
+    <path d="M40 20H360M40 70H360M40 120H360M40 170H360M40 220H360M40 270H360"/>
+    <path d="M40 20V270M90 20V270M140 20V270M190 20V270M240 20V270M290 20V270M340 20V270"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="32" text-anchor="middle">
+    <text x="115" y="55" fill="#0000ff">1</text>
+    <text x="165" y="55" fill="#008000">2</text>
+    <text x="215" y="105" fill="#ff0000">3</text>
+    <text x="265" y="155" fill="#0000ff">1</text>
+    <text x="65" y="205" fill="#008000">2</text>
+    <text x="165" y="255" fill="#0000ff">1</text>
+  </g>
+  <circle cx="315" cy="195" r="14" fill="#000"/>
+  <path d="M315 172V218M292 195H338M299 179L331 211M331 179L299 211" stroke="#000" stroke-width="3"/>
+  <circle cx="310" cy="190" r="4" fill="#fff"/>
+  <path d="M115 195V225M115 195L135 203L115 211" fill="#ff0000" stroke="#ff0000" stroke-width="4"/>
+</svg>

@@ -27,7 +27,12 @@ export const projectRows: Project[][] = [
     { name: "JS30 Canvas", img: "img/projects/canvas.jpg", alt: "Painting Canvas", href: "https://akasos.github.io/JS30-Canvas/" },
     { name: "In the works", img: "img/projects/pair-programming.jpg", alt: "Who's my Pair", href: "https://github.com/akasos/Parrit" },
   ],
-  [construction, construction, construction, construction],
+  [
+    { name: "Minesweeper", img: "img/projects/minesweeper.svg", alt: "Minesweeper", href: "https://akasos.github.io/minesweeper/" },
+    construction,
+    construction,
+    construction,
+  ],
 ];
 
 export const hobbies = [
