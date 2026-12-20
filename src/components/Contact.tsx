@@ -50,9 +50,6 @@ export default function Contact() {
         <p className="contact-info location">
           <i className="material-icons contact-icons">location_on</i> Ogden, UT
         </p>
-        <p className="contact-info phone">
-          <i className="material-icons contact-icons">phone</i>801-721-5994
-        </p>
         <p className="contact-info email">
           <i className="material-icons contact-icons">email</i>austinmoptop@gmail.com
         </p>
