@@ -18,7 +18,7 @@ export const projectRows: Project[][] = [
   [
     { name: "Mahjong", img: "img/projects/mahjong.jpg", alt: "Mahjong", href: "https://github.com/akasos/Mahjong-Java-App" },
     { name: "Game Hub", img: "img/projects/rawgio.png", alt: "video game photo", href: "https://akasos.github.io/game-hub/" },
-    { name: "Xmas Drawing", img: "img/projects/xmas-drawing.jpg", alt: "Christmas Present", href: "https://akasos.github.io/Xmas-Drawing/" },
+    { name: "Xmas Drawing", img: "img/projects/xmas-drawing.jpg", alt: "Christmas Present", href: "https://akasos.github.io/secret-santa/" },
     { name: "Ping Pong Queue", img: "img/projects/table-tennis.jpg", alt: "Ping Pong", href: "https://krpingpong.herokuapp.com/" },
   ],
   [
